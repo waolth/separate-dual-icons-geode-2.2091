@@ -1,4 +1,6 @@
 # Todos:
+
+*Fork updated for Geode v6.1.0 / GD 2.2091 by **waolth**. Original mod created by **Weebify** ([Weebifying/separate-dual-icons-geode](https://github.com/Weebifying/separate-dual-icons-geode)).*
 - dunno
 - i guess compat with custom gamemode colors
 - or chroma icons
@@ -7,7 +9,7 @@
 
 Allows you to customize your 2nd player
 
-![Showcase](weebify.separate_dual_icons/image.png?scale=0.9)
+![Showcase](waolth.separate_dual_icons/image.png?scale=0.9)
 
 ## Special thanks to:
 - [Alphalaneous](user:7834088), for making the original 2.1 version so I can replicate 80% of their code

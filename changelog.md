@@ -1,3 +1,7 @@
+# v1.4.3
+- Updated for Geometry Dash 2.2091 and Geode v6.1.0.
+- Removed `ProfilePage::toggleShip` hook (removed in 2.2091) and updated jetpack handling with null checks.
+
 ## v1.4.2
 - Yet another incompatibility fix for Globed, courtesy to Erymanthus!!
 ## v1.4.1
